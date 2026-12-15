@@ -10,8 +10,9 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1em;
     background-color: lightgray;
-    height: 100vh;
-    width: 100vw;
+    min-height: 100vh;
+    max-width: 100%;
+    overflow-x: hidden;
 }
 
 header {
@@ -26,12 +27,13 @@ header {
 }
 
 header > h1 {
-    border: 1px dotted black;
+    /* border: 1px dotted black; */
     flex: 0 0 200px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.404);
 }
 
 header > nav {
-    border: 1px dotted black;
+    /* border: 1px dotted black; */
     display: flex;
     flex-flow: row wrap;
     justify-content: flex-end;
@@ -55,8 +57,19 @@ header > nav > a:hover {
 
 main {
     background-color: white;
-margin: 10px;
-padding: 10px;
-border-radius: 10px;
-box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.336);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.336);
+}
+
+main > h2 {
+    padding: 3px;
+    margin: 3px;
+}
+
+main > p {
+    padding: 3px;
+    margin: 3px;
+    text-align: justify;
 }
