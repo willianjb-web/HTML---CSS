@@ -14,9 +14,15 @@ body {
     min-height: 100vh;
 }
 
-p, h1, h2 {
+p {
     margin-bottom: 10px;
     text-align: justify;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    line-height: 1.2em;
+    text-align: left;
 }
 
 header, section.normal {
@@ -32,16 +38,18 @@ section.flex-content {
 }
 
 section > article {
-    border: 2px dashed green;
+    
 }
 
 article.text-media {
     display: flex;
     flex-flow: row wrap;
+    justify-content: space-between;
 }
 article.media-text {
     display: flex;
     flex-flow: row wrap-reverse;
+    justify-content: space-between;
 }
 
 article > div.text {
@@ -49,9 +57,20 @@ article > div.text {
 }
 
 article > div.media {
-    flex: 1 0 500px;
+    flex: 1 0 400px;
 }
 
 article > div > p {
     text-align: justify;
+}
+
+div.media > img {
+    display: block;
+    margin: auto;
+}
+
+div.media > iframe {
+    display: block;
+    margin: auto;
+    width: 90%;
 }
